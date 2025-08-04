@@ -21,8 +21,6 @@ Basit, kullanımı kolay ve Türkçe destekli bir komut satırı tabanlı To-Do 
 - OS modülü (Python ile birlikte gelir)
 
 ---
-todo-list/
-├── todo.py             # Ana uygulama dosyası
-├── gorevler.json       # Görevlerin saklandığı JSON dosyası (program çalışınca oluşturulur)
-└── README.md           # Proje açıklama dosyası
+
+
 
